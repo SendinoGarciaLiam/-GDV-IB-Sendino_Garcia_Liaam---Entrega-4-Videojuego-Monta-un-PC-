@@ -1,5 +1,7 @@
 # -GDV-IB-Sendino_Garcia_Liaam---Entrega-4-Videojuego-Monta-un-PC-
 # Monta un PC – Videojuego Educativo
+**Enlace del juego**
+ https://liam007.itch.io/entrega-3
 ## Descripción
 Este proyecto es un videojuego educativo creado en **Construct 3** para la asignatura de
 **Informática Básica**.
@@ -54,7 +56,6 @@ final.
 - Universidad: Universidad de Burgos
 - Curso académico: 2025 - 2026
 - Herramienta: Construct 3
-- https://liam007.itch.io/entrega-3
 - Control de versiones: GitHub Desktop
 ## Licencia
 Este proyecto está bajo la licencia **Creative Commons Attribution-NonCommercialShareAlike 4.0 (CC-BY-NC-SA-4.0)**.
