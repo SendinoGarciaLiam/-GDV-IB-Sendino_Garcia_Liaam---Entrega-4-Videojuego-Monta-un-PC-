@@ -1,4 +1,3 @@
-# -GDV-IB-Sendino_Garcia_Liaam---Entrega-4-Videojuego-Monta-un-PC-
 # Monta un PC – Videojuego Educativo
 **Enlace del juego**
  https://liam007.itch.io/entrega-3
